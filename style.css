@@ -1,0 +1,95 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    font-family: 'Arial', sans-serif;
+}
+
+.container {
+    text-align: center;
+    background: rgba(0, 0, 0, 0.8);
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+}
+
+h1 {
+    color: #00ff88;
+    font-size: 3em;
+    margin-bottom: 20px;
+    text-shadow: 0 0 10px #00ff88;
+}
+
+.scoreboard {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 20px;
+    gap: 40px;
+}
+
+.score {
+    color: #00ff88;
+    font-size: 1.2em;
+}
+
+.score h2 {
+    font-size: 1.5em;
+    margin-bottom: 10px;
+}
+
+.score p {
+    font-size: 2.5em;
+    font-weight: bold;
+    text-shadow: 0 0 10px #00ff88;
+}
+
+canvas {
+    background: #000;
+    border: 3px solid #00ff88;
+    display: block;
+    margin: 20px auto;
+    box-shadow: 0 0 20px #00ff88;
+}
+
+.controls {
+    margin: 20px 0;
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+}
+
+button {
+    padding: 12px 30px;
+    font-size: 1em;
+    background: #00ff88;
+    color: #000;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    background: #00dd77;
+    box-shadow: 0 0 15px #00ff88;
+    transform: scale(1.05);
+}
+
+button:active {
+    transform: scale(0.95);
+}
+
+.instructions {
+    color: #00ff88;
+    font-size: 0.9em;
+    margin-top: 15px;
+}
